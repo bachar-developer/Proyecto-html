@@ -10,41 +10,52 @@
 
     <body  >
         <header>
-            <img src="./src/imgacademykaynsoft.png" alt="Bienvenido a la home"  width="100%">                     
+            <h1><img src="./src/imgacademykaynsoft.png" alt="Kaynsoft Corporation Web"  width="100%"></h1>
             <hr>
 
-
+            <nav>
                 <ul>
-                    <li>
-                        <a href="index.html">Home</a>
-                    </li>
-                    <li>
-                        <a href="about.html">Sobre mi</a></li>
-                    <li>
-                    <details open>
-                        <summary >Cursos Realizados</summary>
+                <li>Home</li>
+                <li>
+                    <a href="about.html">Sobre mi</a></li>
+                <li>
+                    <details open name="menu">
+                        <summary>Cursos Realizados</summary>
                         <ul>
                             <li><a href="html.html">Html</a></li>
                             <li><a href="curso-git-github.html">Git & GitHub</a></li>
                             <li><a href="curso-linux-terminal.html">Linux y terminal</a></li>
-                            <li>Python</li>
+                            <li><a href="curso-python.html" aria-current="page">Python</a></li>
                             <li><a href="curso-Java.html">Java</a></li>
                             <li><a href="curso-SQL.html">SQL</a></li>
                         </ul>
 
-
                     </details>
                 </li>
-                <li>Blog</li>
+                <li>
+                    <details name="menu">
+                        <summary>Noticias</summary>
+                        <ul>
+                            <li>
+                                <a href="news_01.html">Aprende mas sobre quien era Steve Jobs</a>
+                            </li>
+                            <li>
+                                <a href="news_02.html">Aprende mas sobre quien es Bill Gates</a>
+                            </li>
+                        </ul>
+                    </details>
+                </li>
                 <li>Registro</li>
                 <li>Login</li>
                 <li>Contacto</li>
             </ul>
-
+        </nav>
             <hr>
         </header>
 
         <main>
+
+            <h1>Python</h1>
 
             <section>
 
@@ -61,7 +72,14 @@
 
             </figure>   
 
+            <figure>
+                <img src="./ImageProyects/Grafico_prueba_proyects_temperature.png" alt="project_temperature" width="400">
+                <figcaption>
+                    <p>Este proyecto extraie de una lista de clientes sus codigos postales y scrapeaba los datosç
+                        con la pagina de el tiempo y sacaba una grafica con las temperaturas  </p>
+                </figcaption>
 
+                <p>Porfavor visita mi proyecto de temperatura<a href="https://github.com/bachar-developer/project_temperature">&ThinSpace;aqui</a></p>           </figure>
 
             <figure>
                 <img src="./src/imgcertPythonB.png" alt="Python Basico"  width="400">
@@ -74,7 +92,7 @@
             <figure>
                 <img src="./src/imgcertPythonA.png" width="400"></img>
                 <figcaption>
-                <p>Puedes ver el certificado desde la plataforma clickando<a href="https://academia.conquerblocks.com/certificate/share/2048ec59-8c34-480a-8aa0-ac80dbbcca08/">Aqui</a></p>
+                <p>Puedes ver el certificado desde la plataforma clickando<a href="https://academia.conquerblocks.com/certificate/share/2048ec59-8c34-480a-8aa0-ac80dbbcca08/">&ThinSpace;aqui</a></p>
                 </figcaption>
             </figure>
 
