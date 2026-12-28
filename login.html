@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+
+<html lang="es">
+    <head>
+        <title>Login</title>
+        <meta  charset="UTF-8">
+        <meta name="description" content="Pagina para logearse">
+        <meta name="viewport" content="width=device-width , initial-scale=1.0">
+        <link rel="shortcut icon" href="./src/favicon.png" type="favicon.bmp">
+    </head>
+
+    <body  >
+        <header>
+            <h1><img src="./src/imgacademykaynsoft.png" alt="Kaynsoft Corporation Web"  width="100%"></h1>
+            <hr>
+
+            <nav>
+                <ul>
+                <li><a href="index.html">Home</a></li>
+                <li>
+                    <a href="about.html">Sobre mi</a></li>
+                <li>
+                    <details name="menu">
+                        <summary>Cursos Realizados</summary>
+                        <ul>
+                            <li><a href="html.html">Html</a></li>
+                            <li><a href="curso-git-github.html">Git & GitHub</a></li>
+                            <li><a href="curso-linux-terminal.html">Linux y terminal</a></li>
+                            <li><a href="curso-python.html">Python</a></li>
+                            <li><a href="curso-Java.html">Java</a></li>
+                            <li><a href="curso-SQL.html">SQL</a></li>
+                        </ul>
+
+                    </details>
+                </li>
+                <li>
+                    <details name="menu">
+                        <summary>Noticias</summary>
+                        <ul>
+                            <li>
+                                <a href="news_01.html">Aprende mas sobre quien era Steve Jobs</a>
+                            </li>
+                            <li>
+                                <a href="news_02.html">Aprende mas sobre quien es Bill Gates</a>
+                            </li>
+                        </ul>
+                    </details>
+                </li>
+                <li><a href="registro.html">Registro</a></li>
+                <li><a href="login.html" aria-current="page">Login</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+            <hr>
+        </header>
+
+        <main>
+
+            <form action="" method="post">
+                <fieldset>
+                    <legend>Iniciar sesion</legend>
+                        <div>
+                            <label for="mail">Introduce tu Email</label>
+                            <input type="email" name="email" id="mail" required autocomplete="username">
+                        </div>
+                        <br>
+                        <div>
+                            <label for="pass">Introduce tu contraseña</label>
+                            <input type="password" name="pass" id="pass" autocomplete="current-password" required>
+                        </div>
+                </fieldset>
+                <br>
+                <input type="submit" value="Enviar">
+            </form>
+        </main>
+
+
+        <footer>
+            <hr>
+            <p>
+                Todos los derechos reservervados 2026 Kaynsoft Corporation. Copyrights  and code ...made with ♥️.
+            </p>
+        </footer>
+        
+    </body>
+
+</html>
